@@ -1,2 +1,0 @@
-# Studu2
-Paka
